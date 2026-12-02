@@ -14,6 +14,14 @@ Use the projects to see how different elements and constructs can be created and
 | -- | -- | --|
 | [JavaMySQLDemo](https://github.com/NClan-HNC/JavaMySQLDemo) | How to connect to MySQL | Demonstrates insert, query and prepared statements. |
 
+## JavaFX
+
+| Name | Purpose | Notes |
+| -- | -- | --|
+| [CurrencyConverter](https://github.com/NClan-HNC/currencyconverter.git) | Convert from one currency to another | Button, ChoiceBox, VBox, HBox, Language Bundle and currency|
+| [FencingContractor](https://github.com/NClan-HNC/fencingcontractor.git) | Calculate a quote for fencing | Button, ChoiceBox, FileChooser, ImageView, ListView, RadioButton, BorderPane, VBox, HBox |
+| [HolidayChecklist](https://github.com/NClan-HNC/holidaychecklist.git) | Multiple screen holiday planner, uses CSS to style the app | Button, ChoiceBox, FileChooser, ImageView, ListView, RadioButton, BorderPane, VBox, HBox, StackPane|
+
 ## Swing based GUI
 
 | Name | Purpose | Notes |
@@ -25,12 +33,3 @@ Use the projects to see how different elements and constructs can be created and
 | [MultiForms](https://github.com/NClan-HNC/MultipleForms) | Using multiple windows in a single application. | Makes use of IntelliJ Swing UI Designer to create three windows. | 
 | [Swing-CombBox-TimesTable](https://github.com/NClan-HNC/Swing-ComboBox-TimesTable) | Starts with the basic tutorial and exapands it to demonstrate alternate ways to acheive the same result. | 3 versions | 
 | [Swing-RadioButton-ConverterApp](https://github.com/NClan-HNC/Swing-RadioButton-ConverterApp) | Starts with the basic tutorial and expands it to show alternate ways to achieve the same result. | 4 versions |
-
-## JavaFX
-
-| Name | Purpose | Notes |
-| -- | -- | --|
-| [CurrencyConverter](https://github.com/NClan-HNC/currencyconverter.git) | Convert from one currency to another | Button, ChoiceBox, VBox, HBox, Language Bundle and currency|
-| [FencingContractor](https://github.com/NClan-HNC/fencingcontractor.git) | Calculate a quote for fencing | Button, ChoiceBox, FileChooser, ImageView, ListView, RadioButton, BorderPane, VBox, HBox |
-| [HolidayChecklist](https://github.com/NClan-HNC/holidaychecklist.git) | Multiple screen holiday planner | Button, ChoiceBox, FileChooser, ImageView, ListView, RadioButton, BorderPane, VBox, HBox, StackPane|
-
