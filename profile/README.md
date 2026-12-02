@@ -1,8 +1,9 @@
 ![ai-class-banner-smaller](https://github.com/user-attachments/assets/0d14c13f-0433-4b42-bc08-0e1002ec6e53)
 
 ## Contents
-![java-logo](https://github.com/user-attachments/assets/79e1eb7b-c2e4-475a-9c4d-1c8208cee2b5) The projects uploaded here use JDK 22, you may need to update the project or your computer to get a clean build.
-Use the projects to see how different elements and constructs can be created and used. You can always learn something be looking at existing code, as a professional you will need to look at, understand and update other's code.
+![java-logo](https://github.com/user-attachments/assets/79e1eb7b-c2e4-475a-9c4d-1c8208cee2b5) JDKs change and some of the projects here were initially created with a JDK no longer installed by default on the college computers. You may need to update the JDK on the and do a 'rebuild' to clean build and remove all errors and warnings. 
+
+Use the projects to see how different elements and controls can be created and used. You can always learn something be looking at existing code, as a professional you will need to look at, understand and update other's code.
 
 
 | ![image](https://github.com/user-attachments/assets/ebdc6664-2ed2-46d1-acf1-f7a2acc99a5d) | If you clone any of these repos then any 'push' will attempt to push here but you have read only access so it will fail. <br>It is best practice to fork the repo. This will create a copy under your own account. Then you can clone that to your local computer. Or simply download the zip containing the code| ![image](https://github.com/user-attachments/assets/ebdc6664-2ed2-46d1-acf1-f7a2acc99a5d)
