@@ -30,3 +30,7 @@ Use the projects to see how different elements and constructs can be created and
 
 | Name | Purpose | Notes |
 | -- | -- | --|
+| [CurrencyConverter](https://github.com/NClan-HNC/currencyconverter.git) | Convert from one currency to another | Button, ChoiceBox, VBox, HBox, Language Bundle and currency|
+| [FencingContractor](https://github.com/NClan-HNC/fencingcontractor.git) | Calculate a quote for fencing | Button, ChoiceBox, FileChooser, ImageView, ListView, RadioButton, BorderPane, VBox, HBox |
+| [HolidayChecklist](https://github.com/NClan-HNC/holidaychecklist.git) | Multiple screen holiday planner | Button, ChoiceBox, FileChooser, ImageView, ListView, RadioButton, BorderPane, VBox, HBox, StackPane|
+
